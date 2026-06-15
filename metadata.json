@@ -1,0 +1,6 @@
+{
+  "name": "LemburKu Mobile",
+  "description": "Aplikasi Mobile Pencatatan, Pengusulan, dan Approval Lembur Pegawai Biro Organisasi & SDM Kemenkes dengan Asisten AI dan Generator Ilustrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
